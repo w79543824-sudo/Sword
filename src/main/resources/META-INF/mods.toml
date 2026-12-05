@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="starfall"
+version="2.1.0"
+displayName="Starfall v2.1"
+description='''An unbreakable, pre-enchanted, 999 damage sword that cannot be enchanted further.'''
+
+[[dependencies.starfall]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.starfall]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

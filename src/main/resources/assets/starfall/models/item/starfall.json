@@ -1,0 +1,11 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": "starfall:item/starfall_hand",
+ "perspectives": {
+  "gui": "starfall:item/starfall_inventory",
+  "ground": "starfall:item/starfall_inventory",
+  "fixed": "starfall:item/starfall_inventory",
+  "head": "starfall:item/starfall_inventory"
+ }
+}
