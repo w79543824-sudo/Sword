@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["NNN", "ESC", "GBG"],
+  "key": {
+    "N": { "item": "minecraft:nether_star" },
+    "E": { "item": "minecraft:dragon_egg" },
+    "S": { "item": "minecraft:netherite_sword" },
+    "C": { "item": "minecraft:conduit" },
+    "G": { "item": "minecraft:enchanted_golden_apple" },
+    "B": { "item": "minecraft:netherite_block" }
+  },
+  "result": { "item": "awoodenstick:a_wooden_stick" }
+}

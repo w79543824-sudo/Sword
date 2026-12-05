@@ -1,0 +1,121 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "awoodenstick:item/a_wooden_stick",
+  "layer1": "awoodenstick:item/a_wooden_stick_glow",
+  "particle": "awoodenstick:item/a_wooden_stick"
+ },
+ "gui_light": "front",
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    7.5
+   ],
+   "to": [
+    18,
+    18,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#layer0"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#layer0"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    7.5
+   ],
+   "to": [
+    18,
+    18,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#layer1",
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#layer1",
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15,
+      "ambient_occlusion": false
+     }
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    -0.89,
+    -0.89,
+    0
+   ],
+   "scale": [
+    0.889,
+    0.889,
+    0.889
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0.89,
+    -0.89,
+    0
+   ],
+   "scale": [
+    0.889,
+    0.889,
+    0.889
+   ]
+  }
+ }
+}
